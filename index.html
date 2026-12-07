@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="login-container">
+    <div class="login-box">
+        <h2>BARANGAY ATTENDANCE SYSTEM</h2>
+        <p>Admin Login</p>
+
+        <input type="text" id="username"
+        placeholder="Enter Username">
+
+        <input type="password" id="password"
+        placeholder="Enter Password">
+
+        <button onclick="login()">LOGIN</button>
+
+        <p id="loginMessage"></p>
+        <small>Default: admin / 12345</small>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="dashboard hidden">
+
+    <header>
+        <h2>Barangay Attendance System</h2>
+        <button onclick="logout()">LOGOUT</button>
+    </header>
+
+    <div class="welcome">
+        <h3>Welcome, Administrator!</h3>
+        <p id="currentDate"></p>
+    </div>
+
+    <div class="content">
+
+        <h3>Attendance Management</h3>
+
+        <input type="text" id="residentName"
+        placeholder="Enter Resident / Official Name">
+
+        <button onclick="timeIn()">TIME IN</button>
+        <button onclick="timeOut()">TIME OUT</button>
+
+        <h3>Attendance Records</h3>
+
+        <input type="text" id="search"
+        placeholder="Search name..."
+        oninput="displayRecords()">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Date</th>
+                        <th>Time In</th>
+                        <th>Time Out</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

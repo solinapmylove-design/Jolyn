@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f3;
+}
+
+/* LOGIN */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px #999;
+}
+
+.login-box h2 {
+    color: #087443;
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #087443;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #055b34;
+}
+
+#loginMessage {
+    color: red;
+    margin-top: 10px;
+}
+
+/* DASHBOARD */
+.hidden {
+    display: none !important;
+}
+
+header {
+    background: #087443;
+    color: white;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+header button {
+    background: #d93025;
+}
+
+.welcome {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.content {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.content h3 {
+    margin: 15px 0;
+    color: #087443;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 550px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #087443;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.delete-btn {
+    background: #d93025;
+}
+
+@media (max-width: 600px) {
+    header h2 {
+        font-size: 17px;
+    }
+
+    .content {
+        padding: 12px;
+    }
+}
